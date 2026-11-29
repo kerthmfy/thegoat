@@ -2,7 +2,7 @@
 title: making synclassic
 date: 2026-11-29
 topic: Development
-summary: how the whole idea of making in an all in one music management for my iPod.
+summary: how the whole idea of making an all-in-one music management for my iPod.
 draft: yes
 ---
 
