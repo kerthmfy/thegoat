@@ -1436,9 +1436,7 @@ a.dev{cursor:zoom-in}
 
 
 <!-- =====================================================================
-     NOTES + NOW
-     To add a note: copy one <article class="note"> block and paste it at
-     the top of the list. Newest first.
+     NOTES
      ===================================================================== -->
 <section class="sec" id="notes">
   <div class="sec-head">
@@ -1696,7 +1694,7 @@ a.dev{cursor:zoom-in}
      Browsers can't read another site's feed directly (CORS), so it goes through a proxy.
      Order: films.json first (instant), then the live feed replaces it when it arrives. */
   var FEED = "https://letterboxd.com/kerthfyadao/rss/";
-  var MY_PROXY = "";   /* paste your Cloudflare Worker address here (see README) for the most reliable live updates */
+  var MY_PROXY = "";   /* paste your Cloudflare Worker address here (see the top of cloudflare-worker.js) for the most reliable live updates */
   var LIVE = [
     MY_PROXY,
     "https://api.allorigins.win/raw?url=" + encodeURIComponent(FEED),
