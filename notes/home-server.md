@@ -1,8 +1,8 @@
 ---
-title: How my home server is put together
+title: How my home server got put together
 date: 2026-11-27
 topic: Homelab
-summary: Ubuntu, 15+ Docker containers, Caddy in front of everything and Tailscale for remote access. A full walkthrough is on the way.
+summary: how i rawdogged my way to reviving my old dell optiplex pc that has been in the boxes for years to a poorman's server. 
 draft: yes
 ---
 
