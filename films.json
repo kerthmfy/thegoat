@@ -1,5 +1,16 @@
 [
   {
+    "title": "Glass Onion",
+    "year": "2022",
+    "rating": 4.0,
+    "watched": "2026-11-28",
+    "rewatch": false,
+    "liked": true,
+    "url": "https://letterboxd.com/kerthfyadao/film/glass-onion/",
+    "review": "daniel craig should do this until he retires man i love this dude",
+    "spoiler": false
+  },
+  {
     "title": "The Web",
     "year": "2013",
     "rating": 5.0,
@@ -73,17 +84,6 @@
     "rewatch": false,
     "liked": true,
     "url": "https://letterboxd.com/kerthfyadao/film/nerve-2016/",
-    "review": "",
-    "spoiler": false
-  },
-  {
-    "title": "Buddy",
-    "year": "2026",
-    "rating": 3.0,
-    "watched": "2026-10-31",
-    "rewatch": false,
-    "liked": false,
-    "url": "https://letterboxd.com/kerthfyadao/film/buddy-2026/",
     "review": "",
     "spoiler": false
   }
