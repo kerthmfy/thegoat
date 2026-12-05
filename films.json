@@ -1,5 +1,16 @@
 [
   {
+    "title": "Oldboy",
+    "year": "2003",
+    "rating": 5.0,
+    "watched": "2026-12-04",
+    "rewatch": true,
+    "liked": true,
+    "url": "https://letterboxd.com/kerthfyadao/film/oldboy/1/",
+    "review": "had my gf experience this too... had to deal with it twice tho",
+    "spoiler": false
+  },
+  {
     "title": "Glass Onion",
     "year": "2022",
     "rating": 4.0,
@@ -73,17 +84,6 @@
     "rewatch": true,
     "liked": true,
     "url": "https://letterboxd.com/kerthfyadao/film/avengers-age-of-ultron/",
-    "review": "",
-    "spoiler": false
-  },
-  {
-    "title": "Nerve",
-    "year": "2016",
-    "rating": 3.0,
-    "watched": "2016-08-25",
-    "rewatch": false,
-    "liked": true,
-    "url": "https://letterboxd.com/kerthfyadao/film/nerve-2016/",
     "review": "",
     "spoiler": false
   }
