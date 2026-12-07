@@ -1,5 +1,27 @@
 [
   {
+    "title": "Forgotten Island",
+    "year": "2026",
+    "rating": 4.0,
+    "watched": "2026-12-06",
+    "rewatch": false,
+    "liked": true,
+    "url": "https://letterboxd.com/kerthfyadao/film/forgotten-island-2026/",
+    "review": "this is our odyssey taeyow na!",
+    "spoiler": false
+  },
+  {
+    "title": "Oldboy",
+    "year": "2003",
+    "rating": 5.0,
+    "watched": "2026-12-04",
+    "rewatch": true,
+    "liked": true,
+    "url": "https://letterboxd.com/kerthfyadao/film/oldboy/1/",
+    "review": "had my gf experience this too... had to deal with it twice tho",
+    "spoiler": false
+  },
+  {
     "title": "Glass Onion",
     "year": "2022",
     "rating": 4.0,
@@ -63,28 +85,6 @@
     "liked": true,
     "url": "https://letterboxd.com/kerthfyadao/film/visionquest/",
     "review": "fucking hell man. paul bettany you are getting that emmy",
-    "spoiler": false
-  },
-  {
-    "title": "Avengers: Age of Ultron",
-    "year": "2015",
-    "rating": 3.5,
-    "watched": "2026-08-10",
-    "rewatch": true,
-    "liked": true,
-    "url": "https://letterboxd.com/kerthfyadao/film/avengers-age-of-ultron/",
-    "review": "",
-    "spoiler": false
-  },
-  {
-    "title": "Nerve",
-    "year": "2016",
-    "rating": 3.0,
-    "watched": "2016-08-25",
-    "rewatch": false,
-    "liked": true,
-    "url": "https://letterboxd.com/kerthfyadao/film/nerve-2016/",
-    "review": "",
     "spoiler": false
   }
 ]
