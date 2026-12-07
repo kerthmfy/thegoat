@@ -30,6 +30,7 @@ Text needs nothing extra installed. Photos need Pillow, installed once with:
 
 import datetime
 import html
+import json
 import re
 import sys
 import urllib.parse
@@ -275,6 +276,30 @@ PAGE = """<!DOCTYPE html>
      this page is rewritten every time the script runs. -->
 <title>{title} · Kerth Yadao</title>
 <meta name="description" content="{summary}">
+<!-- search engines and AI answer engines: quote the whole note, and treat the homepage as the hub -->
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://kerthmfy.github.io/thegoat/notes/{slug}.html">
+<link rel="me" href="https://kerthmfy.github.io/portfolio_/">
+<link rel="me" href="https://github.com/kerthmfy">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{title} · Kerth Yadao">
+<meta property="og:description" content="{summary}">
+<meta property="og:url" content="https://kerthmfy.github.io/thegoat/notes/{slug}.html">
+<meta property="og:image" content="https://kerthmfy.github.io/thegoat/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {title_json},
+  "datePublished": "{date}",
+  "url": "https://kerthmfy.github.io/thegoat/notes/{slug}.html",
+  "mainEntityOfPage": "https://kerthmfy.github.io/thegoat/notes/{slug}.html",
+  "inLanguage": "en",
+  "author": {{ "@type": "Person", "@id": "https://kerthmfy.github.io/portfolio_/#person", "name": "Kerth Michael Yadao", "url": "https://kerthmfy.github.io/portfolio_/" }},
+  "isPartOf": {{ "@type": "WebSite", "url": "https://kerthmfy.github.io/thegoat/", "name": "Kerth Yadao" }}
+}}
+</script>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <!-- dark only if the switch on the homepage was set to dark -->
 <script>try{{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark"}}catch(e){{}}</script>
@@ -356,6 +381,7 @@ def main():
             continue
         page = PAGE.format(
             made_by=MADE_BY, slug=n["slug"], title=html.escape(n["title"], quote=False), summary=attr(n["summary"]),
+            title_json=json.dumps(n["title"]),
             date=n["date"], pretty=n["pretty"], body=markdown(n["text"]),
             topic=" · " + html.escape(n["topic"], quote=False) if n["topic"] else "")
         if write_if_changed(NOTES / (n["slug"] + ".html"), page):

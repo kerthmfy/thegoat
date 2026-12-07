@@ -1,0 +1,72 @@
+# Kerth Yadao — personal site
+
+> Kerth Michael Yadao's personal site: an always-on home server running 15+ Docker
+> services, the debut album Trajectories, iOS 6 apps and tweaks, films, photos and
+> notes. Manila, Philippines. Work portfolio: https://kerthmfy.github.io/portfolio_/
+
+## Identity
+
+- Full name: Kerth Michael Fernandez Yadao
+- Also known as: Kerth Yadao, KMY., kerthmfy
+- Home: Manila, Philippines · GMT+8
+- Email: yadaokerthmichael@gmail.com
+- Note: likes knowing how things work from end to end. Runs a home server, makes music,
+  and keeps old iPhones and iPods alive.
+- Work portfolio (IT specialist & virtual assistant): https://kerthmfy.github.io/portfolio_/
+
+## Home server
+
+- Ubuntu Server, always on, self-hosted.
+- 15+ containers, managed with Docker Compose and Portainer.
+- Services: Immich (photos), Nextcloud (files and sync), Navidrome (music streaming),
+  Vaultwarden (passwords), AdGuard Home (network-wide DNS ad blocking), Uptime Kuma
+  (monitoring), Glances.
+- Caddy is the reverse proxy; Tailscale provides secure remote access.
+- Storage: internal SSD plus an external HDD.
+
+## Apps and projects
+
+- Marquee — an unofficial Simkl client for iOS 6, written in Objective-C, version 1.0.1.
+  Installed from the Cydia repo at https://kerthmfy.github.io/repo/p/marquee/
+  Source: https://github.com/kerthmfy/Marquee-ios6
+- Matinee — a Letterboxd client for iOS 6, work in progress.
+  Source: https://github.com/kerthmfy/Matinee-ios6
+- imdb-revival — bringing the IMDb app back to life on iOS 6.
+  https://github.com/kerthmfy/imdb-revival
+- repo — a Cydia repo and its website, in Python. https://github.com/kerthmfy/repo
+- synclassic — an all-in-one music management tool for the iPod Classic, in Python.
+  https://github.com/kerthmfy/synclassic
+- Scrubbey — standardizes and cleans playlists for Navidrome, iOpenPod or anything that
+  imports M3U8, in Python. https://github.com/kerthmfy/Scrubbey
+- ylite-android — reverse-engineering the Yamaha Y-connect app, work in progress, Kotlin.
+  https://github.com/kerthmfy/ylite-android
+- shrinkdatvidboi — a shell script that shrinks videos.
+  https://github.com/kerthmfy/shrinkdatvidboi
+
+## Music
+
+- Album "Trajectories" (2026) — debut album by Kerth Yadao, written, arranged and
+  produced by Kerth. https://kerth.bandcamp.com/album/trajectories
+- SoundCloud: https://soundcloud.com/kerth-yadao-239260216
+
+## Films and photos
+
+- Letterboxd, everything watched, rated and loved: https://letterboxd.com/kerthfyadao/
+- Favorites: Aftersun, La Haine, City of God, Speed Racer.
+- Photos on Instagram: https://www.instagram.com/raklht/
+
+## Notes
+
+- Hello, world (Nov 27, 2026) — https://kerthmfy.github.io/thegoat/notes/hello-world.html
+  Welcome to my corner of the internet. Expect notes about my home server, my music, the
+  old iPhones and iPods I keep alive, and whatever I'm learning next.
+- How my home server got put together — draft, coming soon.
+- making synclassic — draft, coming soon.
+
+## Pages
+
+- [Home](https://kerthmfy.github.io/thegoat/): the iPhone lineup of iOS screens, about,
+  projects, GitHub, music, films, photos, notes and links.
+- [Notes](https://kerthmfy.github.io/thegoat/#notes): short write-ups.
+- [Work portfolio](https://kerthmfy.github.io/portfolio_/): services, tools, experience,
+  projects, FAQ, résumé and contact.
