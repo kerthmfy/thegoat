@@ -1,5 +1,16 @@
 [
   {
+    "title": "Wake Up Dead Man",
+    "year": "2025",
+    "rating": 5.0,
+    "watched": "2026-12-08",
+    "rewatch": false,
+    "liked": true,
+    "url": "https://letterboxd.com/kerthfyadao/film/wake-up-dead-man/",
+    "review": "best one in the franchise so far... full review at jeremy renner app",
+    "spoiler": false
+  },
+  {
     "title": "Forgotten Island",
     "year": "2026",
     "rating": 4.0,
@@ -74,17 +85,6 @@
     "liked": true,
     "url": "https://letterboxd.com/kerthfyadao/film/primetime-2026/",
     "review": "",
-    "spoiler": false
-  },
-  {
-    "title": "VisionQuest",
-    "year": "2026",
-    "rating": 5.0,
-    "watched": "2026-11-13",
-    "rewatch": false,
-    "liked": true,
-    "url": "https://letterboxd.com/kerthfyadao/film/visionquest/",
-    "review": "fucking hell man. paul bettany you are getting that emmy",
     "spoiler": false
   }
 ]
