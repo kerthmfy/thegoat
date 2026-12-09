@@ -1,0 +1,50 @@
+# Keeps the On GitHub section up to date.
+# Every day GitHub runs scripts/repos.py, which lists my public repositories and
+# rewrites the list between REPOS:START and REPOS:END on index.html.
+# If anything changed, it saves and republishes the site.
+#
+# Run it by hand: GitHub → your repo → Actions → "Update repos" → Run workflow.
+
+name: Update repos
+
+on:
+  schedule:
+    - cron: "35 2 * * *"   # every day at 02:35 UTC (10:35 in Manila)
+  workflow_dispatch:        # adds the "Run workflow" button
+  push:
+    paths:
+      - ".github/workflows/repos.yml"
+      - "scripts/repos.py"
+
+permissions:
+  contents: write   # to save index.html
+  pages: write      # to ask GitHub Pages to republish
+
+concurrency: repos  # one run at a time
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read my public repositories
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/repos.py kerthmfy index.html
+
+      - name: Save and republish if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- index.html; then
+            echo "No repository changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "Update repositories from GitHub"
+          git pull --rebase   # in case the films or notes bot saved something meanwhile
+          git push
+          gh api --method POST "repos/${{ github.repository }}/pages/builds" || echo "Pages will pick it up on its next build."

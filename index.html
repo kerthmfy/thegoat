@@ -624,7 +624,6 @@ a.dev{cursor:zoom-in}
 .fields dd{margin:0;color:#222;overflow-wrap:anywhere}
 .fields a{color:#0b63c4;text-decoration:none}
 .fields a:hover{text-decoration:underline}
-.fields .rule{grid-column:1/-1;height:1px;margin:3px 0;background:#e5dfcf}
 .book-btns{position:absolute;left:clamp(18px,4vw,40px);right:clamp(18px,4vw,40px);bottom:18px;display:flex;justify-content:space-between}
 .book-btns span{display:inline-flex;gap:6px}
 .bb2{display:inline-block;padding:3px 12px;border-radius:5px;font:12px/1.4 var(--ui);color:#333;border:1px solid #a7a296;background:linear-gradient(#fff,#e9e5da);box-shadow:inset 0 1px 0 #fff,0 1px 1px rgba(0,0,0,.12)}
@@ -1214,10 +1213,7 @@ a.dev{cursor:zoom-in}
         <div class="search" aria-hidden="true">&#x2315; Search</div>
         <p class="grp">All Contacts</p>
         <div role="tablist" aria-label="Contacts">
-          <div class="letter">H</div><ul class="names"><li><button role="tab" id="tab-server" aria-controls="card-server" aria-selected="false">Home <b>Server</b></button></li></ul>
           <div class="letter">K</div><ul class="names"><li><button role="tab" id="tab-kerth" aria-controls="card-kerth" aria-selected="true">Kerth <b>Yadao</b></button></li></ul>
-          <div class="letter">M</div><ul class="names"><li><button role="tab" id="tab-marquee" aria-controls="card-marquee" aria-selected="false"><b>Marquee</b></button></li></ul>
-          <div class="letter">T</div><ul class="names"><li><button role="tab" id="tab-traj" aria-controls="card-traj" aria-selected="false"><b>Trajectories</b></button></li></ul>
         </div>
       </div>
       <div class="pg r">
@@ -1231,43 +1227,6 @@ a.dev{cursor:zoom-in}
           <dt>films</dt><dd><a href="https://letterboxd.com/kerthfyadao/" target="_blank" rel="noopener noreferrer">letterboxd.com/kerthfyadao</a></dd>
           <dt>photos</dt><dd><a href="https://www.instagram.com/raklht/" target="_blank" rel="noopener noreferrer">instagram.com/raklht</a></dd>
           <dt>music</dt><dd><a href="https://kerth.bandcamp.com/album/trajectories" target="_blank" rel="noopener noreferrer">kerth.bandcamp.com</a></dd>
-          <div class="rule"></div>
-          <dt>note</dt><dd>Likes knowing how things work from end to end. Runs a home server, makes music, and keeps old iPhones and iPods alive.</dd>
-          <dt>made</dt><dd>A home server (15+ containers), the album Trajectories, iOS 6 apps</dd>
-          <dt>on my list</dt><dd>Automation tools, Linux admin, a server write-up, more music</dd>
-        </dl>
-      </div>
-      <div class="card" id="card-server" role="tabpanel" aria-labelledby="tab-server" hidden>
-        <div class="card-top"><div class="photo">&#x2318;</div><div><h3>Home Server</h3><p>Ubuntu · always on</p></div></div>
-        <dl class="fields">
-          <dt>runs</dt><dd>Ubuntu Server, Docker Compose</dd>
-          <dt>containers</dt><dd>15+, managed with Portainer</dd>
-          <dt>services</dt><dd>Immich, Nextcloud, Navidrome, Vaultwarden, AdGuard Home, Uptime Kuma</dd>
-          <dt>front door</dt><dd>Caddy reverse proxy</dd>
-          <dt>remote</dt><dd>Tailscale</dd>
-          <dt>storage</dt><dd>Internal SSD + external HDD</dd>
-          <dt>more</dt><dd><a href="#projects">See the whole setup ▸</a></dd>
-        </dl>
-      </div>
-      <div class="card" id="card-marquee" role="tabpanel" aria-labelledby="tab-marquee" hidden>
-        <div class="card-top"><div class="photo">M<img src="marquee-icon.png" alt="Marquee app icon" onerror="this.remove()"></div><div><h3>Marquee</h3><p>Simkl client for iOS 6</p></div></div>
-        <dl class="fields">
-          <dt>platform</dt><dd>iOS 6</dd>
-          <dt>language</dt><dd>Objective-C</dd>
-          <dt>version</dt><dd>1.0.1</dd>
-          <dt>install</dt><dd><a href="https://kerthmfy.github.io/repo/p/marquee/" target="_blank" rel="noopener noreferrer">Cydia · kerthmfy.github.io/repo</a></dd>
-          <dt>code</dt><dd><a href="https://github.com/kerthmfy/Marquee-ios6" target="_blank" rel="noopener noreferrer">github.com/kerthmfy/Marquee-ios6</a></dd>
-          <dt>more</dt><dd><a href="#code">All my repos ▸</a></dd>
-        </dl>
-      </div>
-      <div class="card" id="card-traj" role="tabpanel" aria-labelledby="tab-traj" hidden>
-        <div class="card-top"><div class="photo"><img src="cover.jpg" alt="Trajectories album cover"></div><div><h3>Trajectories</h3><p>Debut album · 2026</p></div></div>
-        <dl class="fields">
-          <dt>artist</dt><dd>Kerth Yadao</dd>
-          <dt>released</dt><dd>2026</dd>
-          <dt>credits</dt><dd>Written, arranged and produced by Kerth</dd>
-          <dt>listen</dt><dd><a href="https://kerth.bandcamp.com/album/trajectories" target="_blank" rel="noopener noreferrer">Bandcamp</a> · <a href="https://soundcloud.com/kerth-yadao-239260216" target="_blank" rel="noopener noreferrer">SoundCloud</a></dd>
-          <dt>more</dt><dd><a href="#music">The player ▸</a></dd>
         </dl>
       </div>
         <div class="book-btns" aria-hidden="true"><span class="bb2">+</span><span><span class="bb2">Edit</span><span class="bb2">Share</span></span></div>
@@ -1398,7 +1357,8 @@ a.dev{cursor:zoom-in}
 
 <!-- =====================================================================
      CODE: GitHub repos, styled like an iOS 6 table view (think Cydia's Sources).
-     To add a repo: copy one <li> line and change the name, text and language.
+     The list between REPOS:START and REPOS:END is written by scripts/repos.py from
+     my public GitHub repos, so don't edit it by hand.
      ===================================================================== -->
 <section class="sec" id="code">
   <div class="sec-head">
@@ -1406,23 +1366,21 @@ a.dev{cursor:zoom-in}
   </div>
   <div class="table-view">
     <div class="tv-bar"><a class="tv-btn" href="https://github.com/kerthmfy" target="_blank" rel="noopener noreferrer">@kerthmfy</a><span>Repositories</span><a class="tv-btn" href="https://github.com/kerthmfy?tab=repositories" target="_blank" rel="noopener noreferrer">All&nbsp;▸</a></div>
-    <h3 class="src-h">iOS 6 apps &amp; tweaks</h3>
+    <!-- REPOS:START -->
+    <h3 class="src-h">Newest first</h3>
     <ul class="src">
-      <li><a href="https://github.com/kerthmfy/Marquee-ios6" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>Marquee-ios6</b><small>An unofficial SimKL client for iOS 6.</small><em><i style="--c:#438eff"></i>Objective-C · ★ 3</em></span><i class="chev" aria-hidden="true">›</i></a></li>
-      <li><a href="https://github.com/kerthmfy/Matinee-ios6" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>Matinee-ios6</b><small>A Letterboxd client for iOS 6. Work in progress.</small><em><i style="--c:#438eff"></i>Objective-C</em></span><i class="chev" aria-hidden="true">›</i></a></li>
-      <li><a href="https://github.com/kerthmfy/imdb-ios6-revival" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>imdb-ios6-revival</b><small>Bringing the IMDb app back to life on iOS 6.</small><em><i style="--c:#8a8f98"></i>Logos</em></span><i class="chev" aria-hidden="true">›</i></a></li>
-      <li><a href="https://github.com/kerthmfy/repo" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>repo</b><small>My Cydia repo and its website.</small><em><i style="--c:#3572a5"></i>Python</em></span><i class="chev" aria-hidden="true">›</i></a></li>
+      <li><a href="https://github.com/kerthmfy/ug-revived" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>ug-revived</b><small>Brings Ultimate Guitar Tabs 2.1.0 app to it&#x27;s second life on iOS 6.</small><em><i style="--c:#8a8f98"></i>Logos</em></span><i class="chev" aria-hidden="true">›</i></a></li>
+      <li><a href="https://github.com/kerthmfy/respn" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>respn</b><small>Brings ESPN&#x27;s ScoreCenter app back to life on iOS 6.</small><em><i style="--c:#438eff"></i>Objective-C</em></span><i class="chev" aria-hidden="true">›</i></a></li>
+      <li><a href="https://github.com/kerthmfy/repo" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>repo</b><small>my cydia repo and website :)</small><em><i style="--c:#3572a5"></i>Python</em></span><i class="chev" aria-hidden="true">›</i></a></li>
+      <li><a href="https://github.com/kerthmfy/synclassic" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>synclassic</b><small>An all-in-one music management tool for your iPod.  Currently in beta.</small><em><i style="--c:#3572a5"></i>Python</em></span><i class="chev" aria-hidden="true">›</i></a></li>
+      <li><a href="https://github.com/kerthmfy/Marquee-ios6" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>Marquee-ios6</b><small>An unofficial SimKL client for iOS 6</small><em><i style="--c:#438eff"></i>Objective-C</em></span><i class="chev" aria-hidden="true">›</i></a></li>
+      <li><a href="https://github.com/kerthmfy/imdb-revival" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>imdb-revival</b><small>Bring IMDB back to life on iOS 6.</small><em><i style="--c:#8a8f98"></i>Logos</em></span><i class="chev" aria-hidden="true">›</i></a></li>
+      <li><a href="https://github.com/kerthmfy/ylite-android" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>ylite-android</b><small>RE- Yamaha Y-connect app, wip</small><em><i style="--c:#a97bff"></i>Kotlin</em></span><i class="chev" aria-hidden="true">›</i></a></li>
+      <li><a href="https://github.com/kerthmfy/Matinee-ios6" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>Matinee-ios6</b><small>letterboxd client for ios 6, wip</small><em><i style="--c:#438eff"></i>Objective-C</em></span><i class="chev" aria-hidden="true">›</i></a></li>
+      <li><a href="https://github.com/kerthmfy/Scrubbey" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>Scrubbey</b><small>Standardize and clean playlists for Navidrome, iOpenPod or any music software that supports M3U8 importing.</small><em><i style="--c:#3572a5"></i>Python</em></span><i class="chev" aria-hidden="true">›</i></a></li>
+      <li><a href="https://github.com/kerthmfy/shrinkdatvidboi" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>shrinkdatvidboi</b><small>shrink your videos ya man</small><em><i style="--c:#89e051"></i>Shell</em></span><i class="chev" aria-hidden="true">›</i></a></li>
     </ul>
-    <h3 class="src-h">Music tools</h3>
-    <ul class="src">
-      <li><a href="https://github.com/kerthmfy/synclassic" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>synclassic</b><small>A music management tool for the iPod Classic.</small><em><i style="--c:#3572a5"></i>Python</em></span><i class="chev" aria-hidden="true">›</i></a></li>
-      <li><a href="https://github.com/kerthmfy/Scrubbey" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>Scrubbey</b><small>Standardizes and cleans playlists for Navidrome, iOpenPod or anything that imports M3U8.</small><em><i style="--c:#3572a5"></i>Python</em></span><i class="chev" aria-hidden="true">›</i></a></li>
-    </ul>
-    <h3 class="src-h">Side quests</h3>
-    <ul class="src">
-      <li><a href="https://github.com/kerthmfy/ylite-android" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>ylite-android</b><small>Reverse-engineering the Yamaha Y-connect app. Work in progress.</small><em><i style="--c:#a97bff"></i>Kotlin</em></span><i class="chev" aria-hidden="true">›</i></a></li>
-      <li><a href="https://github.com/kerthmfy/shrinkdatvidboi" target="_blank" rel="noopener noreferrer"><span class="src-t"><b>shrinkdatvidboi</b><small>Shrink your videos, ya man.</small><em><i style="--c:#89e051"></i>Shell</em></span><i class="chev" aria-hidden="true">›</i></a></li>
-    </ul>
+    <!-- REPOS:END -->
   </div>
 </section>
 
