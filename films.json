@@ -1,5 +1,16 @@
 [
   {
+    "title": "Kiss Kiss Bang Bang",
+    "year": "2005",
+    "rating": 4.0,
+    "watched": "2026-12-10",
+    "rewatch": false,
+    "liked": true,
+    "url": "https://letterboxd.com/kerthfyadao/film/kiss-kiss-bang-bang-2005/",
+    "review": "i really dont know what the fuck is going on honestly",
+    "spoiler": false
+  },
+  {
     "title": "Wake Up Dead Man",
     "year": "2025",
     "rating": 5.0,
@@ -74,17 +85,6 @@
     "liked": true,
     "url": "https://letterboxd.com/kerthfyadao/film/resident-evil-2026/",
     "review": "can me have some of that",
-    "spoiler": false
-  },
-  {
-    "title": "Primetime",
-    "year": "2026",
-    "rating": 4.0,
-    "watched": "2026-11-13",
-    "rewatch": false,
-    "liked": true,
-    "url": "https://letterboxd.com/kerthfyadao/film/primetime-2026/",
-    "review": "",
     "spoiler": false
   }
 ]
