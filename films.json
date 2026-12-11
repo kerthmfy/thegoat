@@ -1,5 +1,16 @@
 [
   {
+    "title": "The Adventures of Milo and Otis",
+    "year": "1986",
+    "rating": null,
+    "watched": "2026-12-11",
+    "rewatch": false,
+    "liked": false,
+    "url": "https://letterboxd.com/kerthfyadao/film/the-adventures-of-milo-and-otis/",
+    "review": "fuck the director, the production crew, the studio, the people behind this, the executives, who green lit this bullshit, fuck you all. hell even the narrator fuck you too",
+    "spoiler": false
+  },
+  {
     "title": "Kiss Kiss Bang Bang",
     "year": "2005",
     "rating": 4.0,
@@ -74,17 +85,6 @@
     "liked": true,
     "url": "https://letterboxd.com/kerthfyadao/film/you-can-see-everything/",
     "review": "a master manipulator wife and a jackass narcissist husband. what a fucking combo man.",
-    "spoiler": false
-  },
-  {
-    "title": "Resident Evil",
-    "year": "2026",
-    "rating": 4.0,
-    "watched": "2026-11-26",
-    "rewatch": false,
-    "liked": true,
-    "url": "https://letterboxd.com/kerthfyadao/film/resident-evil-2026/",
-    "review": "can me have some of that",
     "spoiler": false
   }
 ]
