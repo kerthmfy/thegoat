@@ -1,8 +1,30 @@
 [
   {
+    "title": "Dune: Part Three",
+    "year": "2026",
+    "rating": 4.0,
+    "watched": "2026-12-20",
+    "rewatch": false,
+    "liked": true,
+    "url": "https://letterboxd.com/kerthfyadao/film/dune-part-three/",
+    "review": "ill just advance log this because im broke and ill just wait for it to go digital... because we've watched doomsday instead of this",
+    "spoiler": false
+  },
+  {
+    "title": "Ray Gunn",
+    "year": "2026",
+    "rating": 4.0,
+    "watched": "2026-12-19",
+    "rewatch": false,
+    "liked": true,
+    "url": "https://letterboxd.com/kerthfyadao/film/ray-gunn/",
+    "review": "beautiful coverage",
+    "spoiler": false
+  },
+  {
     "title": "Avengers: Doomsday",
     "year": "2026",
-    "rating": 3.0,
+    "rating": 2.5,
     "watched": "2026-12-16",
     "rewatch": false,
     "liked": true,
@@ -63,28 +85,6 @@
     "liked": true,
     "url": "https://letterboxd.com/kerthfyadao/film/forgotten-island-2026/",
     "review": "this is our odyssey taeyow na!",
-    "spoiler": false
-  },
-  {
-    "title": "Oldboy",
-    "year": "2003",
-    "rating": 5.0,
-    "watched": "2026-12-04",
-    "rewatch": true,
-    "liked": true,
-    "url": "https://letterboxd.com/kerthfyadao/film/oldboy/1/",
-    "review": "had my gf experience this too... had to deal with it twice tho",
-    "spoiler": false
-  },
-  {
-    "title": "Glass Onion",
-    "year": "2022",
-    "rating": 4.0,
-    "watched": "2026-11-28",
-    "rewatch": false,
-    "liked": true,
-    "url": "https://letterboxd.com/kerthfyadao/film/glass-onion/",
-    "review": "daniel craig should do this until he retires man i love this dude",
     "spoiler": false
   }
 ]
