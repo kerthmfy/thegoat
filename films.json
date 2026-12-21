@@ -1,5 +1,16 @@
 [
   {
+    "title": "Wildwood",
+    "year": "2026",
+    "rating": 5.0,
+    "watched": "2026-12-20",
+    "rewatch": false,
+    "liked": true,
+    "url": "https://letterboxd.com/kerthfyadao/film/wildwood-2026/",
+    "review": "middle fingies up to generative ai fr",
+    "spoiler": false
+  },
+  {
     "title": "Dune: Part Three",
     "year": "2026",
     "rating": 4.0,
@@ -74,17 +85,6 @@
     "liked": true,
     "url": "https://letterboxd.com/kerthfyadao/film/wake-up-dead-man/",
     "review": "best one in the franchise so far... full review at jeremy renner app",
-    "spoiler": false
-  },
-  {
-    "title": "Forgotten Island",
-    "year": "2026",
-    "rating": 4.0,
-    "watched": "2026-12-06",
-    "rewatch": false,
-    "liked": true,
-    "url": "https://letterboxd.com/kerthfyadao/film/forgotten-island-2026/",
-    "review": "this is our odyssey taeyow na!",
     "spoiler": false
   }
 ]
