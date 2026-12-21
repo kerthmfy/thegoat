@@ -1,5 +1,5 @@
 # Keeps the Films section up to date.
-# Every day GitHub runs scripts/letterboxd.py, and if my Letterboxd diary
+# Every Monday GitHub runs scripts/letterboxd.py, and if my Letterboxd diary
 # has something new, it saves films.json and republishes the site.
 #
 # Run it by hand: GitHub → your repo → Actions → "Update films" → Run workflow.
@@ -8,7 +8,7 @@ name: Update films
 
 on:
   schedule:
-    - cron: "17 2 * * *"   # every day at 02:17 UTC (10:17 in Manila)
+    - cron: "17 2 * * 1"   # every Monday at 02:17 UTC (10:17 in Manila)
   workflow_dispatch:        # adds the "Run workflow" button
   push:
     paths:
