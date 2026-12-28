@@ -1,5 +1,71 @@
 [
   {
+    "title": "Love Actually",
+    "year": "2003",
+    "rating": 3.5,
+    "watched": "2026-12-28",
+    "rewatch": false,
+    "liked": true,
+    "url": "https://letterboxd.com/kerthfyadao/film/love-actually/",
+    "review": "ned might be the ceo but colin is in fact... the god of sex",
+    "spoiler": false
+  },
+  {
+    "title": "Milk & Serial",
+    "year": "2024",
+    "rating": 4.0,
+    "watched": "2026-12-26",
+    "rewatch": false,
+    "liked": true,
+    "url": "https://letterboxd.com/kerthfyadao/film/milk-serial/",
+    "review": "best prank ever",
+    "spoiler": false
+  },
+  {
+    "title": "Tokyo Godfathers",
+    "year": "2003",
+    "rating": 5.0,
+    "watched": "2026-12-25",
+    "rewatch": false,
+    "liked": true,
+    "url": "https://letterboxd.com/kerthfyadao/film/tokyo-godfathers/",
+    "review": "cats in this film, peak merry chrysler",
+    "spoiler": false
+  },
+  {
+    "title": "The Holdovers",
+    "year": "2023",
+    "rating": 5.0,
+    "watched": "2026-12-24",
+    "rewatch": true,
+    "liked": true,
+    "url": "https://letterboxd.com/kerthfyadao/film/the-holdovers/1/",
+    "review": "three years later, it just gets better. still bittersweet. but keeps me reminded in life. \"keep your head up.\"",
+    "spoiler": false
+  },
+  {
+    "title": "Dune: Part Two",
+    "year": "2024",
+    "rating": 5.0,
+    "watched": "2026-12-22",
+    "rewatch": true,
+    "liked": true,
+    "url": "https://letterboxd.com/kerthfyadao/film/dune-part-two/1/",
+    "review": "",
+    "spoiler": false
+  },
+  {
+    "title": "Dune",
+    "year": "2021",
+    "rating": 4.0,
+    "watched": "2026-12-22",
+    "rewatch": true,
+    "liked": true,
+    "url": "https://letterboxd.com/kerthfyadao/film/dune-2021/1/",
+    "review": "",
+    "spoiler": false
+  },
+  {
     "title": "Wildwood",
     "year": "2026",
     "rating": 5.0,
@@ -19,72 +85,6 @@
     "liked": true,
     "url": "https://letterboxd.com/kerthfyadao/film/dune-part-three/",
     "review": "ill just advance log this because im broke and wait for it to go digital... because we've watched doomsday instead of this and im so pissed off.",
-    "spoiler": false
-  },
-  {
-    "title": "Ray Gunn",
-    "year": "2026",
-    "rating": 4.0,
-    "watched": "2026-12-19",
-    "rewatch": false,
-    "liked": true,
-    "url": "https://letterboxd.com/kerthfyadao/film/ray-gunn/",
-    "review": "beautiful coverage",
-    "spoiler": false
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "year": "2026",
-    "rating": 2.5,
-    "watched": "2026-12-16",
-    "rewatch": false,
-    "liked": true,
-    "url": "https://letterboxd.com/kerthfyadao/film/avengers-doomsday/",
-    "review": "solutions? i think not ANYWAYS MFDOOM APPRECIATION",
-    "spoiler": false
-  },
-  {
-    "title": "Moon Knight",
-    "year": "2022",
-    "rating": 4.0,
-    "watched": "2026-12-12",
-    "rewatch": true,
-    "liked": true,
-    "url": "https://letterboxd.com/kerthfyadao/film/moon-knight-2022/",
-    "review": "",
-    "spoiler": false
-  },
-  {
-    "title": "The Adventures of Milo and Otis",
-    "year": "1986",
-    "rating": null,
-    "watched": "2026-12-11",
-    "rewatch": false,
-    "liked": false,
-    "url": "https://letterboxd.com/kerthfyadao/film/the-adventures-of-milo-and-otis/",
-    "review": "fuck the director, the production crew, the studio, the people behind this, the executives, who green lit this bullshit, fuck you all. hell even the narrator fuck you too",
-    "spoiler": false
-  },
-  {
-    "title": "Kiss Kiss Bang Bang",
-    "year": "2005",
-    "rating": 4.0,
-    "watched": "2026-12-10",
-    "rewatch": false,
-    "liked": true,
-    "url": "https://letterboxd.com/kerthfyadao/film/kiss-kiss-bang-bang-2005/",
-    "review": "i really dont know what the fuck is going on honestly",
-    "spoiler": false
-  },
-  {
-    "title": "Wake Up Dead Man",
-    "year": "2025",
-    "rating": 5.0,
-    "watched": "2026-12-08",
-    "rewatch": false,
-    "liked": true,
-    "url": "https://letterboxd.com/kerthfyadao/film/wake-up-dead-man/",
-    "review": "best one in the franchise so far... full review at jeremy renner app",
     "spoiler": false
   }
 ]
